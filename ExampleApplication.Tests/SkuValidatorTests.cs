@@ -24,6 +24,7 @@
         [DataRow("ABCD-1234")]   // too long
         [DataRow("ABC1234")]     // missing hyphen
         [DataRow("ABC-12A4")]    // non-digit
+        [DataRow("abc-1234")]    // incorrect casing
         public void IsValid_WhenSkuIsInvalid_ReturnsFalse(string sku)
         {
             Assert.IsFalse(SkuValidator.IsValid(sku));
